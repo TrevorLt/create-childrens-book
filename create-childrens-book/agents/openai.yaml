@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Children's Book"
+  short_description: "Co-create clear concept books for children ages 8–10"
+  default_prompt: "Use $create-childrens-book to help me turn a complex concept into a book for ages 8–10. Start by discussing learning goals, characters, and story directions with me; do not generate the whole book at once."
