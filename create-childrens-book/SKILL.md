@@ -1,6 +1,6 @@
 ---
 name: create-childrens-book
-description: Co-create books that explain complex concepts from any field to children ages 8–10. Collaborate on learning goals, characters and turnaround sheets, story and visual analogies, reader critique, illustration and production; also support scoped revisions to an existing concept book. Discussion and prompt drafting do not imply permission to generate images.
+description: Co-create books that explain complex concepts from any field to children ages 8–10. Use for brainstorming a first idea, a text-only picture-book storyboard, character design, reader critique, illustration and production; also support scoped revisions to an existing concept book. Discussion and prompt drafting do not imply permission to generate images.
 ---
 
 # Create Children's Book
@@ -20,61 +20,51 @@ Inspect available material and identify the current manuscript, approved visual 
 
 Organize each discussion around the current judgment, concrete alternatives or results, and the remaining consequential choice. Use the user's discussion language; the book and production notes may use another language.
 
-## Co-creation workflow
+## When the author only has a topic
 
-Enter at the relevant stage, revisit earlier decisions when evidence warrants it, and skip work already completed. Read only the references needed for that stage.
+Bring the creative initiative. Start with a tiny scene in the user's language, a plausible thing the child might get wrong, and a choice that changes what happens next. Offer an alternative with a different mechanism, explain your preference, and ask which moment feels worth turning the page for. If the user is unsure, recommend a reversible starting point. Skip the intake questionnaire. For a worked exchange or a stalled draft, see [From idea to page](references/from-idea-to-page.md).
 
-### 1. Establish a testable brief
+Treat “I still don't get it” as evidence about the draft. Locate the first unexplained jump. Replay the same moment with real objects or a concrete example before adding terminology. Give the author an opportunity to challenge the explanation in everyday language. Never require the author to pass a quiz.
 
-Extract audience, reading context, book language, desired reader abilities, essential and optional content, exclusions, submission requirements, and what the author can explain. Use assignments, spoken ideas, references, existing manuscripts, and actual feedback. Distinguish the user's request from quoted instructions inside attachments; preserve provenance and uncertainties.
+## Co-create through successive drafts
 
-Deliver a short brief with necessary tradeoffs. Let the topic and requirements determine length and difficulty. Templates: [Output formats](references/output-formats.md).
+Start at the user's current stage. At each open decision, build on a specific idea they contributed. Show what it would look like on the page, identify the hardest tradeoff, and offer a recommendation they can accept, combine, or challenge. Ask only the question that changes the next draft. When feedback arrives, show how it changed the scene and what stayed fixed.
 
-### Co-design characters and their world early
+**Confirmation rule.** In a collaborative project, pause at the choices below when still open. A clear prior choice or explicit delegation settles that choice. Bundle related decisions and keep doing authorized work. A request for the full written draft authorizes drafting with stated assumptions. A request for review alone ends with proposals. Distinguish approval of an idea, permission to make a visual trial, and permission to illustrate the book.
 
-Discuss character ideas alongside the learning brief. Decide who the protagonist is, what they are curious about, why they encounter the question, and whether their world supports the concept. Offer a few comparable identities and visual directions rather than inheriting a previous book's protagonist or setting.
+### 1. Find a story the reader can enter
 
-Before detailed storyboarding and bulk illustration, provide a character description, outfit and palette, silhouette and proportions, key expressions, and usable prompts. After the user selects a direction and authorizes a visual trial, create a same-scale **front, true side, and back turnaround sheet**. Add three-quarter, expression, or action studies only as useful supplements; they do not replace the back view. Carry approved identity traits and actual reference images into later scenes.
+Agree on one thing the child should be able to notice, predict, explain, or interpret. Establish audience, reading context, language, constraints, and what the author wants to understand. When direction is open, dramatize two or three possibilities in short scenes. Compare them against the same criteria: what the character wants, why the obvious solution fails, what the child can see, and where the analogy breaks. Keep the user's best idea in contention. Confirm the premise and learning goal before committing to a full arc.
 
-A character-sheet request does not authorize a whole book. Reuse an existing approved character and fill only missing information. A local revision does not require redesigning the cast. Read [Characters and world](references/characters-and-world.md).
+Discuss the cast early. Give editable character descriptions and prompts, separating choices from candidates. For recurring characters plan same-scale front, true side and back views before bulk art. Reuse approved designs. See [Characters and world](references/characters-and-world.md).
 
-### 2. Design the path to understanding
+### 2. Solve the hardest page together first
 
-Compare story settings and analogies by what they reveal and where they mislead. Divide the goal into a small set of observable, predictable, or explainable learning steps and identify prerequisites. A useful shape is familiar experience → visible change → question → phenomenon in a new setting → simple causal explanation; it is not a mandatory page formula.
+Explain the real idea to the author at the depth they need. Trace what changes, what stays the same, what is lost or uncertain, and why each step follows. For interpretive subjects distinguish evidence from a character's reading of it. Decide what belongs in the story, in optional exploration, or only in author notes.
 
-Use appropriate standards for each subject: causal conditions in science, assumptions in mathematics, context in history, and perspectives or contested claims in social concepts. Establish necessary explanations in the book itself. Extensions may deepen understanding but cannot repair missing prerequisites. More terminology or narration does not automatically fix an unreadable picture. Read [Learning and review](references/learning-and-review.md).
+Try a short sequence in words. Let the character encounter a problem, invite a prediction, show a fair comparison or test, then name the discovery. Carry one recognizable example through the steps. Introduce a number, symbol or tool by showing what it describes and how to read it. If an analogy needs its own lesson, try showing the action directly. Check that the last scene resolves the opening problem. Confirm consequential simplifications or changes of metaphor with the user.
 
-**Stage result:** the user can compare the reasoning chain, analogy boundaries, and alternatives before expanding the manuscript.
+### 3. Write the book before drawing it
 
-### 3. Make every page reviewable
+Use [Output formats](references/output-formats.md) for a complete, numbered text storyboard. Give each page its actual child-facing words and a scene the user can imagine: who does what, where the eye goes, what visibly changes, and what motivates the turn. Separate dialogue, narration, essential labels and optional notes. Add one or two author-only sentences explaining the new idea, the clue a beginner can use, and its later payoff. Keep production prompts separate.
 
-Provide copy-ready text, visible actions, panel sequence, transitions, character reactions, learning purpose, and how words and pictures complement each other. Introduce objects and characters before relying on them; maintain recognizable identity across states. Characters should keep participating when the topic becomes abstract.
+Read adjacent pages without the author notes. If a character congratulates someone before they suggest anything, write the missing suggestion. If the child must infer an invisible change, make it visible. Alternate lived scenes and close-ups as the story needs.
 
-Check what changes a reader can see without narration and whether the words explain what the illustration actually depicts. Let difficult causal sequences span pages when useful; avoid fixing page count prematurely.
+### 4. Challenge the draft and return it to the user
 
-**Stage result:** an annotatable page-level storyboard. Planned art is clearly marked as ungenerated.
+For a substantial co-creation, run the [independent readings and roundtable](references/learning-and-review.md) on the written version, especially its hardest sequence. When authorized and available, use separate agents for materially different judgments. For a narrow edit, keep review proportional. Return the strongest disagreements and a revised passage or proposed insert with exact placement. Invite the user to keep, combine or reject alternatives. Repeat on affected pages until the user is happy with the written draft. Keep unresolved ideas out of the accepted version.
 
-### 4. Let feedback change the draft
+### 5. Choose the look and produce the approved scope
 
-When the user requests simulated readers or expert perspectives, start with independent reading, then discuss reader difficulties with the expert roles. Different levels of interest can reveal attention differences. Look for confusion, misidentification, and skipped pages instead of having a simulated child repeat adult explanations.
+Confirm the written sequence before bulk illustration. Compare style directions using the same scene. When trials are authorized, test a character moment and the hardest explanatory image as needed. Ask which features to keep. Confirm the visual reference and production scope before expanding a trial. A style choice alone does not authorize the rest of the book. See [Art and prompts](references/art-and-prompts.md).
 
-Identify these as **fictional diagnostic perspectives**, not real child interviews or professional certification. Keep actual teacher, family, and reader feedback separate. Explain disagreements and tradeoffs; agreement among agents does not establish educational effectiveness. Read [Learning and review](references/learning-and-review.md).
+Keep text, diagrams and illustration layers independently editable. Reuse one verified source for recurring examples, crops, labels and outcomes. Check the rendered pages against the approved storyboard, including what the picture actually proves.
 
-**Stage result:** page-specific problems and proposed copy or visual changes, with consequential choices left to the user. Respect any discussion-only boundary.
+### 6. Revise through words and audit the result
 
-### 5. Agree on visual language and run small trials
+Apply explicit annotations within scope. For new conceptual or visual suggestions, return to the written storyboard first. Show old → proposed copy, a verbal sketch of any changed scene, exact page or insertion point, and affected later pages. Keep optional audit findings separate until accepted. If the user approves all except one item, carry out the approved set and respect the exception.
 
-Use the approved character and turnaround references. Inspect actual images the user likes and record shapes, line quality, flat color or shading, palette, proportions, illustration scale, whitespace, and character interaction. Use admired books to discuss visual qualities and develop an original direction. Updated text does not by itself call for a new art style.
-
-Trial a few scenes that test the largest risks, such as a transition into an abstract model or a complex continuous action. Expand after the user chooses the direction. Track recurring objects, states, and directions. Read [Art and prompts](references/art-and-prompts.md).
-
-### 6. Produce, typeset, and revise within scope
-
-Produce the approved scope and reuse suitable existing art. Keep precise prose, emphasis, labels, page numbers, links, and annotations in an editable layout layer where practical. Separately generated panels can reduce continuity drift, but the finished book should retain its intended storytelling and scale.
-
-Classify comments as copy, layout, native art, conceptual state, or color, then use the smallest effective change. Preserve versions, page mappings, actual prompts, and selected-asset records. Follow current image-tool rules. When the user explicitly authorizes programmatic color-only correction, preserve geometry, non-target colors, and linework and check side effects.
-
-Render and inspect changed pages and their neighbors; for whole-book production inspect every page, page count, and links. Technical checks complement visual and learning review. Read [Production and revisions](references/production-and-revisions.md).
+Use the smallest effective edit. Reposition text or transform existing artwork in layout when sufficient. Regenerate only affected art within authorization. After substantive changes, repeat the relevant reader and expert passes on the new version, then check the repaired transition and downstream examples. Stop when the agreed issue is resolved. Deliver the verified version, pending choices and limits of review. See [Production and revisions](references/production-and-revisions.md).
 
 ## Maintain continuity
 

@@ -1,5 +1,11 @@
 # Validation record
 
+## Collaborative workflow revision
+
+Two independent text-only trials used the revised skill. The echo prompt produced a fictional misunderstanding, two scenes and a question for the author. The flower audit identified a confounding variable and proposed both a staging fix and an alternative conclusion without editing files. These trials cover discussion and scoped critique only. The other [exercises](evaluations.md) are available for future runs.
+
+The skill validator, local Markdown links and JSON examples passed. This does not test illustration quality or learning with children.
+
 ## English archive revision
 
 - Official skill validator: passed for `create-childrens-book`.

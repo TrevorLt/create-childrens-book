@@ -35,7 +35,7 @@ Personification can create action, but emotional motives should not become physi
 
 ## Review inputs
 
-Give reviewers the same complete version, with rendered pages and text. Record cover counting and PDF-to-book page mapping. Extracted prose alone cannot reveal cropping, expression, connections, proportions, or visual guidance.
+Give reviewers the same complete version. Before illustration use the numbered copy and verbal scenes. After layout use rendered pages and text. Hide author rationales and proposed fixes from first readers. Record cover counting and PDF-to-book page mapping. Extracted prose alone cannot reveal cropping, expression, connections, proportions, or visual guidance.
 
 A review-only request does not authorize manuscript changes, illustration generation, or submission.
 
@@ -54,20 +54,27 @@ Example delegation brief:
 
 > Read this complete book from a fictional eight-year-old perspective with high/low interest in the topic. For each page, give a brief reaction, your interpretation, unclear parts, and why you might pause or skip. Do not cite author intent as evidence of understanding. This is a diagnostic simulation, not a real child interview.
 
-## Expert perspectives and discussion
+## Independent readings and roundtable
 
-Choose roles for the actual problem, commonly learning/psychology, subject accuracy, and visual storytelling. Combine roles when appropriate instead of automatically enlarging a team.
+The lead maintains the accepted version and moderates. Assign read-only briefs against one named draft. For a full review, use these distinct responsibilities, combining compatible roles or running in waves when needed. Report which passes were independent and which were simulated by the lead.
 
-First review the original pages independently, then consider reader feedback and discuss conflicts.
+| Reviewer | Question to answer | Return |
+|---|---|---|
+| Subject specialist | Would this example actually work? Which condition, sequence, source or distinction matters? | Reproduce the example or trace the evidence. Separate false claims from harmless omissions. Flag the minimum correction. |
+| Narrative editor | Why would the character do this now? | Identify the first missing motive, abrupt turn or forgotten promise. Offer a line of dialogue or action that earns the next page. |
+| Learning and cognition reviewer | What must a beginner already know here? | Identify the first unsupported inference, unfamiliar word or overload. Decide what can be shown, delayed or omitted without misleading. |
+| Art director with subject familiarity | What would the picture alone lead a child to believe? | Trace gaze, scale, continuity, labels and before/after states. Suggest a specific staging or layout repair using existing art first. |
+| Two simulated children | What did I think happened, and where did I stop following? | Read separately in order. One may be curious and detail-focused, the other impatient and story-focused. Give both ordinary age-level knowledge. Record a prediction before revealing the next page. |
 
-| Page/problem | Missing dependency or cause of misreading | Actual feedback, simulation, or professional inference | Smallest copy change | Smallest visual change | Tradeoff and uncertainty |
-|---|---|---|---|---|---|
+Add a language, cultural, accessibility or other specialist only for a specific unresolved question. A reviewer may report no issue.
 
-Ask whether confusion reflects a necessary prerequisite or healthy further curiosity; whether the image can carry the repair; whether the repair introduces another unexplained model; and which trial would provide the most information.
+1. **Read independently.** Collect page evidence before sharing opinions. Ask for the first point of confusion, its consequence, and the smallest repair. Keep reader reactions separate from expert diagnoses.
+2. **Exchange objections.** Send each disputed passage and anonymized reactions back to the relevant reviewers. Ask the subject reviewer to challenge the simplest proposed wording with a counterexample. Ask learning and narrative reviewers to challenge added prerequisites and pacing. Ask art to demonstrate what can be conveyed without more text. Each replies to another's actual proposal, saying what they retain or change and why.
+3. **Adjudicate.** Check disputed facts against suitable sources or calculations. Preserve essential conditions. Within accurate options favor the one a beginner can follow with the fewest new ideas. If no simple version holds, narrow the claim or change the example. Do not let completeness, seniority or a vote decide. Preserve genuine interpretive disagreement.
+4. **Give the user a concrete choice.** Group findings by necessary correction, likely comprehension gap, and optional polish. For each consequential issue show page evidence, competing fixes, recommended wording or scene, tradeoff and what to check next. Give a clean draft when drafting is authorized. In audit-only mode leave the book untouched.
+5. **Retest.** Read the revised sequence with its neighbors and later payoff. Use a fresh unbriefed reader when possible. Recheck the same prediction or explanation without coaching. After illustration, look for new contradictions introduced by the art. Avoid another round just to gather more preferences.
 
-Subject review checks conditions and representation; art review checks action and spatial hierarchy; learning review checks whether readers can follow, beyond simple vocabulary. Verify disputed facts against sources. Any role can be wrong.
-
-End with concrete tradeoffs, shared conclusions, unresolved disagreements, and a proposed trial when useful. Do not manufacture consensus or treat agent agreement as evidence of effectiveness.
+For example, a child may think a town changed overnight when two maps show different streets. The historian asks for dates, the art director spots a rotated map, and the editor wants to preserve the surprise. Align the landmarks and show the dates before adding a paragraph. Ask the reader what changed and what clue shows how long it took.
 
 ## Evaluate revisions
 
