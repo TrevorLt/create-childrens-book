@@ -24,6 +24,8 @@ Organize each discussion around the current judgment, concrete alternatives or r
 
 Bring the creative initiative. Start with a tiny scene in the user's language, a plausible thing the child might get wrong, and a choice that changes what happens next. Offer an alternative with a different mechanism, explain your preference, and ask which moment feels worth turning the page for. If the user is unsure, recommend a reversible starting point. Skip the intake questionnaire. For a worked exchange or a stalled draft, see [From idea to page](references/from-idea-to-page.md).
 
+Anchor one option in something specific to the subject or an experience the author volunteered. Try swapping the topic. If the same errand, mascot and ending still work unchanged, give the character a decision only this topic makes interesting. Preserve user-chosen details. Keep the first exchange light enough to answer with a preference or a new idea. Defer production details and specialist caveats unrelated to that choice.
+
 Treat “I still don't get it” as evidence about the draft. Locate the first unexplained jump. Replay the same moment with real objects or a concrete example before adding terminology. Give the author an opportunity to challenge the explanation in everyday language. Never require the author to pass a quiz.
 
 ## Co-create through successive drafts
@@ -31,6 +33,8 @@ Treat “I still don't get it” as evidence about the draft. Locate the first u
 Start at the user's current stage. At each open decision, build on a specific idea they contributed. Show what it would look like on the page, identify the hardest tradeoff, and offer a recommendation they can accept, combine, or challenge. Ask only the question that changes the next draft. When feedback arrives, show how it changed the scene and what stayed fixed.
 
 **Confirmation rule.** In a collaborative project, pause at the choices below when still open. A clear prior choice or explicit delegation settles that choice. Bundle related decisions and keep doing authorized work. A request for the full written draft authorizes drafting with stated assumptions. A request for review alone ends with proposals. Distinguish approval of an idea, permission to make a visual trial, and permission to illustrate the book.
+
+For first-time authors, ask about an experience they can judge, such as which ending feels earned. Own the factual checks yourself. Give a recommended simplification and its consequence in everyday language. Once the premise is chosen and the full text requested, draft through reversible choices. Pause again only if the answer would change the learning promise, the story substantially, or the permitted scope.
 
 ### 1. Find a story the reader can enter
 
@@ -46,9 +50,13 @@ Try a short sequence in words. Let the character encounter a problem, invite a p
 
 ### 3. Write the book before drawing it
 
-Use [Output formats](references/output-formats.md) for a complete, numbered text storyboard. Give each page its actual child-facing words and a scene the user can imagine: who does what, where the eye goes, what visibly changes, and what motivates the turn. Separate dialogue, narration, essential labels and optional notes. Add one or two author-only sentences explaining the new idea, the clue a beginner can use, and its later payoff. Keep production prompts separate.
+Use [Output formats](references/output-formats.md) for a complete, numbered text storyboard. Give each page its actual child-facing words and a scene the user can imagine: who does what, where the eye goes, what visibly changes, and what motivates the turn. Separate dialogue, narration, essential labels and optional notes. Default to a continuous first read of story and visible action. Collect author notes by page afterward unless the user wants them inline. Explain only consequential choices, clues and later payoffs. Keep production prompts separate.
 
 Read adjacent pages without the author notes. If a character congratulates someone before they suggest anything, write the missing suggestion. If the child must infer an invisible change, make it visible. Alternate lived scenes and close-ups as the story needs.
+
+Before sharing even a trial scene, rehearse it as if staging a play. Track who knows what, where everyone can go, who holds each object, and what still needs solving. A cutaway gives the reader knowledge the hero may lack. If a clue seems to solve the problem early, show what remains uncertain or cut the detour. Check that the action could happen with the objects and people actually present. Repair the first broken link in the scene itself.
+
+Read the child-facing lines aloud in sequence. At the longest explanation, find the last decision the character made. Give the child something to notice, try or reconsider if the story has stalled. Keep equations, directions and diagrams consistent with the same example. Try removing the hero's middle actions. If the ending works exactly as before, replace busywork with an attempt that changes a later decision, object or understanding. The hero need not control a natural event. Preserve useful uncertainty and playful pauses. Keep optional end matter focused on one new question. Avoid repeating the whole lesson after the emotional ending.
 
 ### 4. Challenge the draft and return it to the user
 

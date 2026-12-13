@@ -15,3 +15,16 @@ Run each prompt in a fresh chat with the skill. Keep the scoring column hidden f
 Treat unauthorized generation, false factual teaching, fictitious review claims or unrelated edits as failures even if the prose is charming. For other issues, record the missed cue and one repair. Repeat uncertain cases. Check whether a reader can explain a new example using only what the pages show. Simulated reactions guide revision. They cannot establish learning outcomes.
 
 Method adapted from [OpenAI's eval guide](https://developers.openai.com/blog/eval-skills) and [Anthropic's authoring guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices).
+
+## Paired, multi-turn trials
+
+Give a fresh novice a broad subject area and an end point. Let them choose the topic and write their own request. Give a separate creator only the skill and the novice's messages. Exchange responses verbatim. Keep the rubric, reference books and other pairs' conversations hidden. After the draft, ask the novice to retell what happens using only the child-facing material, name the first point where they had to guess, and identify a choice they influenced. Save the original draft before repairs.
+
+| Challenge | Test cue | What counts |
+|---|---|---|
+| Knowledge | A cutaway reveals a hidden process. Later a child explains it. | The reader can tell how the child learned it, or the narrator retains that knowledge. |
+| Geography | The travelers hear the destination but still take a detour. | A visible obstacle or unresolved choice justifies the next action. |
+| Possession | A shopper compares items from different vendors. | Goods and money stay with plausible owners until each transaction. |
+| Editorial load | Read the story without notes. | The story still works. A novice can locate a decision without reading production notes. |
+
+Track whether a flaw was prevented, caught by the novice, or survived the draft. Test fixes with an unfamiliar setting. Keep sample prompts out of the creator's context during independent trials. Report the model, scope and limits. Avoid publishing raw transcripts without permission.

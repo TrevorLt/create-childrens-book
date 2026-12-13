@@ -76,6 +76,10 @@ Add a language, cultural, accessibility or other specialist only for a specific 
 
 For example, a child may think a town changed overnight when two maps show different streets. The historian asks for dates, the art director spots a rotated map, and the editor wants to preserve the surprise. Align the landmarks and show the dates before adding a paragraph. Ask the reader what changed and what clue shows how long it took.
 
+## Check what the pictures imply
+
+Hide the narration. Ask which option looks foolish, inconvenient or inevitable, and why. A visual joke can accidentally settle a choice the words leave open. In a genuine tradeoff, let the unchosen option remain desirable. In a comparison, check whether an unrelated visual difference could explain the outcome. Restore the words and resolve any conflict at its source.
+
 ## Evaluate revisions
 
 Compare the same task before and after: tracking an object, distinguishing states, or predicting a result. Simulations generate hypotheses. In actual reading sessions, children may point, draw the next event, or explain in their own words. Adult friends understanding the book does not establish child comprehension.
